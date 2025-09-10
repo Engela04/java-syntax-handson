@@ -1,6 +1,6 @@
 # Java Syntax and Data Types Handson Practice
 
-**Nama:** [Engela Kristin Tebenu ]
+**Nama:** [Engela Kristin Taebenu ]
 **NIM:** [2482010]
 **Kelas:** [Sistem Informasi]
 **Mata Kuliah:** Pemrograman Berorientasi Objek

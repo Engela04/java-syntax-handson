@@ -1,0 +1,41 @@
+Taks1 :
+      SINTAX CHECKER
+        -.int 2number = 10; diperbaiki menjadi int number2 = 10;(nama variabel tidak boleh diawali angka)
+        -.String first name = "Budi"; diperbaiki menjadi String firstName = "Budi";(nama variabel tidak
+          boleh mengandung spasi)
+        -.int class = 25; diperbaiki menjadi int classNumber = 25;(nama variabel tidak boleh menggunakan
+          keyword(class))kurang titik dan koma
+      NAMING CONVERSION
+        -.namaLengkapMahasiswa
+        -.nimMahasiswa
+        -.alamatMahasiswa
+        -.StatusAktifKuliah
+        (semua huruf pertama kecil, kata selanjutnya diawali dengan hurf besar)
+
+Taks2 :
+      DATA TYPE LIMITS
+        -.Belum eksplorasi tambahan untuk data lain
+      SIMPE CASTING CALCULATOR
+        -.Operasi  matematika  belum diimplementasi
+
+Taks3 :
+      DATA LOSS STUDY
+        -.Belum ada 3 skenario tambahan untuk data loss
+      TYPE CASTING EXPERIMENT
+        -.Espace sequence nya salah
+        -.Belum ada ekperimen tambahan sesuai TODO
+
+Taks4 :
+      BIODATA MAHASISWA
+        -.input tambahan (semester,jurusan,tahun masuk) belum ditambahkan
+      UNIT CONVERETER
+        -.Case 2 dan 3 belum diimplementasi (celsius-fahrenheit,rupiah-dollar)
+
+Taks5 :
+      GRADE CALCULATOR
+        -.Escape sequence salah
+        -.Belum ada validasi input (0-100)
+        -.Fitur konversi skala 4.0 dan status kelulusan belum ditambahkan
+
+
+
